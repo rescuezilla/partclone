@@ -655,7 +655,7 @@ AC_ARG_WITH([bashcompdir],
 
 if test "x$with_bashcompdir" = "xyes"; then
     PKG_CHECK_VAR([bashcompdir], [bash-completion], [completionsdir], [],
-        [bashcompdir='${datadir}/bash-completion/completions'])
+        [bashcompdir="${sysconfdir}/bash_completion.d"])
 elif test "x$with_bashcompdir" = "xno"; then
     bashcompdir=""
 fi
